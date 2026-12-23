@@ -20,6 +20,11 @@ members:
     email: weiqi@citi.sinica.edu.tw
     website: https://github.com/w3iqi 
     description: Wei-Qin currently works at the Research Center for Information Technology Innovation at the Academia Sinica. With a background in history, she has recently focused on issues related to digital preservation and research data management (RDM), including web archiving policies, open access to and presentation of web-based archival materials, and the promotion of research data management.
+  - name: Chin Lung Chang
+    img: chinlung.png
+    position: Research Software Engineer
+    email: evirt@iis.sinica.edu.tw
+    description: I currently work at the Institute of Information Science, Academia Sinica. I specialize in full-stack web development, website design and planning, and complex document processing. I have contributed to the development and maintenance of several medium- to large-scale websites, including the Taiwan Roadkill Observation Network (roadkill.tw), the 318 website (public.318.io), and Taiwan’s Government Open Data Platform (data.gov.tw). My professional interests lie in the theory and practice of programming languages and document processing. On a more casual note, I’m also interested in exploring the applications of large language models (LLMs) in web development, with the goal of reducing website maintenance costs through locally hosted LLMs.
   - name: Tyng-Ruey Chuang
     img: trc.jpg
     position: Principal Investigator and Project lead

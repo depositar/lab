@@ -20,6 +20,11 @@ members:
     email: weiqi@citi.sinica.edu.tw
     website: https://github.com/w3iqi
     description: 現任職於中央研究院資訊科技創新研究中心。具歷史學背景，近來關注數位保存與研究資料管理（RDM）相關議題，包括網路典藏政策、網路檔案資料之開放取用與呈現，以及研究資料管理推廣等工作。
+  - name: 張欽隆
+    img: chinlung.png
+    position: 研究軟體工程師
+    email: evirt@iis.sinica.edu.tw
+    description: 現任職於中央研究院資訊科學研究所。專精網頁全端開發、網站設計規劃、複雜文件資料處理。曾經參與開發過「路殺社 (roadkill.tw)」、「318 網站 (public.318.io)」、「政府資料開放平臺 (data.gov.tw)」等等中大型網站的開發與維護。專業上的興趣是程式語言與文件處理的理論與實做。比較不專業的興趣是 LLM 在網站開發上的應用，期許能透過本地 LLM 來降低網站的維護成本。
   - name: 莊庭瑞
     img: trc.jpg
     position: 實驗室主持人
