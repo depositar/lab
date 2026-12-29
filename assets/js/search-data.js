@@ -307,6 +307,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/261229/";
+            },},{id: "news-depositar-lab-and-ascdc-co-host-research-data-matters-a-research-data-management-meetup",
+          title: 'depositar lab and ASCDC Co-host Research Data Matters: A Research Data Management Meetup...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/261230/";
             },},{id: "projects-sunflower-movement-archive",
           title: 'Sunflower Movement Archive',
           description: "",

@@ -307,6 +307,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/261229/";
+            },},{id: "news-depositar-lab-與數位文化中心共同舉辦-研究資料大小事-交流小聚",
+          title: 'depositar lab 與數位文化中心共同舉辦「研究資料大小事」交流小聚',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/261230/";
             },},{id: "projects-318-公民運動文物紀錄典藏庫",
           title: '318 公民運動文物紀錄典藏庫',
           description: "",
