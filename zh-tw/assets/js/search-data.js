@@ -307,8 +307,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/261229/";
-            },},{id: "news-depositar-lab-與數位文化中心共同舉辦-研究資料大小事-交流小聚",
-          title: 'depositar lab 與數位文化中心共同舉辦「研究資料大小事」交流小聚',
+            },},{id: "news-39-depositar-lab-與數位文化中心共同舉辦-研究資料大小事-交流小聚-39",
+          title: '&amp;#39;depositar lab 與數位文化中心共同舉辦「研究資料大小事」交流小聚&amp;#39;',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/261230/";
