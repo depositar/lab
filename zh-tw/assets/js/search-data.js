@@ -302,6 +302,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/261006/";
+            },},{id: "news-depositar-lab-參與-rda-第-27-屆全體會議-分享臺灣研究資料管理實務經驗",
+          title: 'depositar lab 參與 RDA 第 27 屆全體會議，分享臺灣研究資料管理實務經驗',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/261229/";
             },},{id: "projects-318-公民運動文物紀錄典藏庫",
           title: '318 公民運動文物紀錄典藏庫',
           description: "",

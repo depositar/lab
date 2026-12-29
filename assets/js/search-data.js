@@ -302,6 +302,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/261006/";
+            },},{id: "news-depositar-lab-at-the-27th-rda-plenary-sharing-research-data-management-practices-from-taiwan",
+          title: 'depositar lab at the 27th RDA Plenary: Sharing Research Data Management Practices from...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/261229/";
             },},{id: "projects-sunflower-movement-archive",
           title: 'Sunflower Movement Archive',
           description: "",
